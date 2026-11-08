@@ -41,7 +41,7 @@
 		<PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.403" PrivateAssets="All" />
 		<PackageReference Include="PolySharp" Version="1.16.0" PrivateAssets="All" />
 		<PackageReference Include="System.Text.Json" Version="10.0.14" />
-		<PackageReference Include="Transmitly" Version="0.4.6-2.49f3191" />
+		<PackageReference Include="Transmitly" Version="0.5.0" />
 	</ItemGroup>
 	<ItemGroup Condition="'$(TargetFrameworkIdentifier)' == '.NETFramework'">
 		<Reference Include="System.Net.Http" />
